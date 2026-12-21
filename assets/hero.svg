@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Awesome Open Source You Should Know - AI and AI Agents curated by Sid Dani">
+<title>Awesome Open Source You Should Know - AI &amp; AI Agents</title>
+<defs>
+  <radialGradient id="goldGlow" cx="0.82" cy="0.45" r="0.52">
+    <stop offset="0%" stop-color="#C8A96A" stop-opacity="0.14"/>
+    <stop offset="60%" stop-color="#8F7544" stop-opacity="0.04"/>
+    <stop offset="100%" stop-color="#0E0E0F" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#C8A96A" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#C8A96A" stop-opacity="0.06"/>
+    <stop offset="100%" stop-color="#C8A96A" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="goldLine" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#C8A96A" stop-opacity="0.85"/>
+    <stop offset="100%" stop-color="#C8A96A" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="heroClip">
+    <rect width="1200" height="360" rx="16"/>
+  </clipPath>
+</defs>
+<style>
+  @keyframes scan {
+    0% { transform: translateX(-420px); }
+    100% { transform: translateX(1320px); }
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+  @keyframes nodeGlow {
+    0%, 100% { opacity: 0.85; }
+    50% { opacity: 0.35; }
+  }
+  .sweep-rect { animation: scan 9s linear infinite; }
+  .status-dot { animation: pulse 2.6s ease-in-out infinite; }
+  .orbit-dot { animation: nodeGlow 3.8s ease-in-out infinite; }
+  .orbit-dot-d { animation: nodeGlow 3.8s 1.9s ease-in-out infinite; }
+  .eyebrow { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 500; letter-spacing: 2.1px; fill: #C8A96A; }
+  .title-main { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 46px; font-weight: 700; letter-spacing: -1.1px; fill: #F1EEE8; }
+  .title-gold { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 46px; font-weight: 700; letter-spacing: -1.1px; fill: #C8A96A; }
+  .subtitle { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; fill: #A9A59D; }
+  .telemetry { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 500; letter-spacing: 0.9px; fill: #A9A59D; }
+  .node-label { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 600; letter-spacing: 0.9px; fill: #F1EEE8; text-anchor: middle; }
+  .core-label { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; fill: #C8A96A; text-anchor: middle; }
+  .core-sub { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 10.5px; fill: #A9A59D; text-anchor: middle; }
+</style>
+<g clip-path="url(#heroClip)">
+  <rect width="1200" height="360" fill="#0E0E0F"/>
+  <rect width="1200" height="360" fill="url(#goldGlow)"/>
+  <g stroke="#2A2826" stroke-opacity="0.45" stroke-width="1">
+    <line x1="752" y1="32" x2="752" y2="328"/>
+  </g>
+  <rect x="60" y="0" width="120" height="3" fill="#C8A96A"/>
+  <rect class="sweep-rect" x="0" y="0" width="360" height="360" fill="url(#sweep)"/>
+
+  <!-- Left copy block -->
+  <text class="eyebrow" x="60" y="68">AWESOME AI &amp; AI AGENTS  //  CURATED BY SID DANI</text>
+  <text class="title-main" x="60" y="136">Awesome Open Source</text>
+  <text class="title-gold" x="60" y="188">You Should Know</text>
+  <rect x="60" y="202" width="180" height="2" fill="url(#goldLine)"/>
+  <text class="subtitle" x="60" y="232">Open-source AI &amp; AI agent repos, tools, and frameworks -</text>
+  <text class="subtitle" x="60" y="256">vetted, sandboxed, and broken down on video.</text>
+
+  <line x1="60" y1="286" x2="720" y2="286" stroke="#2A2826" stroke-width="1"/>
+  <circle class="status-dot" cx="66" cy="314" r="4.5" fill="#7FB685"/>
+  <text class="telemetry" x="80" y="318">4 VETTED AI REPOS  ·  3 CATEGORIES  ·  UPDATED 2026-12-20  ·  WATCH: ALL CLEAR</text>
+
+  <!-- Right precision AI Agent Stack diagram (x=780..1156, center=968,180) -->
+  <g>
+    <circle cx="968" cy="180" r="144" fill="none" stroke="#2A2826" stroke-width="1" stroke-dasharray="3 6"/>
+    <circle cx="968" cy="180" r="98" fill="none" stroke="#8F7544" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Connector hairlines from core to 4 perimeter nodes -->
+    <g stroke="#8F7544" stroke-width="1.25" stroke-opacity="0.8">
+      <line x1="924" y1="150" x2="882" y2="108"/>
+      <line x1="1012" y1="150" x2="1054" y2="108"/>
+      <line x1="924" y1="210" x2="882" y2="252"/>
+      <line x1="1012" y1="210" x2="1054" y2="252"/>
+    </g>
+
+    <!-- Connector anchor dots -->
+    <circle class="orbit-dot" cx="903" cy="129" r="3" fill="#C8A96A"/>
+    <circle class="orbit-dot-d" cx="1033" cy="129" r="3" fill="#C8A96A"/>
+    <circle class="orbit-dot-d" cx="903" cy="231" r="3" fill="#C8A96A"/>
+    <circle class="orbit-dot" cx="1033" cy="231" r="3" fill="#C8A96A"/>
+
+    <!-- Top-left node -->
+    <rect x="782" y="66" width="166" height="44" rx="8" fill="#151517" stroke="#2A2826" stroke-width="1.25"/>
+    <circle cx="798" cy="88" r="3" fill="#C8A96A"/>
+    <text class="node-label" x="872" y="92">AGENTS &amp; DEVICES</text>
+
+    <!-- Top-right node -->
+    <rect x="988" y="66" width="166" height="44" rx="8" fill="#151517" stroke="#2A2826" stroke-width="1.25"/>
+    <circle cx="1004" cy="88" r="3" fill="#C8A96A"/>
+    <text class="node-label" x="1078" y="92">CODING AGENTS</text>
+
+    <!-- Bottom-left node -->
+    <rect x="782" y="250" width="166" height="44" rx="8" fill="#151517" stroke="#2A2826" stroke-width="1.25"/>
+    <circle cx="798" cy="272" r="3" fill="#C8A96A"/>
+    <text class="node-label" x="872" y="276">MEMORY &amp; NOTES</text>
+
+    <!-- Bottom-right node -->
+    <rect x="988" y="250" width="166" height="44" rx="8" fill="#151517" stroke="#2A2826" stroke-width="1.25"/>
+    <circle cx="1004" cy="272" r="3" fill="#C8A96A"/>
+    <text class="node-label" x="1078" y="276">MODELS &amp; ROUTING</text>
+
+    <!-- Center AI AGENT core -->
+    <rect x="898" y="146" width="140" height="68" rx="12" fill="#151517" stroke="#C8A96A" stroke-width="1.75"/>
+    <text class="core-label" x="968" y="177">AI AGENT</text>
+    <text class="core-sub" x="968" y="196">Vetted Stack</text>
+  </g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="359" rx="16" fill="none" stroke="#2A2826" stroke-width="1"/>
+</svg>
