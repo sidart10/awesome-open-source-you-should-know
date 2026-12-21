@@ -26,6 +26,7 @@ Open-source AI and AI agent repos vetted, sandboxed, and broken down on video.
 
 - **[JosssphZhou/poki](https://github.com/JosssphZhou/poki)** — An AI agent that uses your iPhone like you do (AGPL-3.0, Swift, 2026-11-29) — Watch: [IG](https://www.instagram.com/reel/DgWM8rUBAs-/) · [X](https://x.com/siddaniagi/status/2127210202906980846) · [LI](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532976018652061697/)
 - **[wangzan101/Mika](https://github.com/wangzan101/Mika)** — An AI agent that runs your Android phone (Apache-2.0, Kotlin, 2026-11-28) — Watch: [IG](https://www.instagram.com/reel/DgToIYHhTI_/) · [X](https://x.com/siddaniagi/status/2126847867004535238) · [LI](https://www.linkedin.com/feed/update/urn:li:ugcPost:7532613697542860800/)
+- **[ReMynd](https://remyndai.com)** — Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ### AI Developer Tools & Coding
 
