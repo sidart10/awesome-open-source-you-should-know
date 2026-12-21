@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-20",
+  "count": 4,
+  "categories": [
+    "AI Agents & Automation",
+    "Memory, Notes & Knowledge",
+    "Models, Routing & Inference"
+  ],
+  "items": [
+    {
+      "id": "erkamyaman/sleepytoken",
+      "kind": "github_repo",
+      "name": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "one_liner": "Your AI plan's leftover allowance, used while you sleep",
+      "category": "Models, Routing & Inference",
+      "licence": "MIT",
+      "language": "Rust",
+      "published_at": "2026-12-20",
+      "videos": {
+        "instagram": "https://www.instagram.com/reel/DhLZq9WyG_v/",
+        "youtube": "https://youtube.com/shorts/TShEmQQAi-4",
+        "x": "https://x.com/siddaniagi/status/2134727079241646454",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7540463275260456960/"
+      },
+      "watch_status": "ok"
+    },
+    {
+      "id": "josssphzhou/poki",
+      "kind": "github_repo",
+      "name": "JosssphZhou/poki",
+      "url": "https://github.com/JosssphZhou/poki",
+      "one_liner": "An AI agent that uses your iPhone like you do",
+      "category": "AI Agents & Automation",
+      "licence": "AGPL-3.0",
+      "language": "Swift",
+      "published_at": "2026-11-29",
+      "videos": {
+        "instagram": "https://www.instagram.com/reel/DgWM8rUBAs-/",
+        "x": "https://x.com/siddaniagi/status/2127210202906980846",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532976018652061697/"
+      },
+      "watch_status": "ok"
+    },
+    {
+      "id": "wangzan101/mika",
+      "kind": "github_repo",
+      "name": "wangzan101/Mika",
+      "url": "https://github.com/wangzan101/Mika",
+      "one_liner": "An AI agent that runs your Android phone",
+      "category": "AI Agents & Automation",
+      "licence": "Apache-2.0",
+      "language": "Kotlin",
+      "published_at": "2026-11-28",
+      "videos": {
+        "instagram": "https://www.instagram.com/reel/DgToIYHhTI_/",
+        "x": "https://x.com/siddaniagi/status/2126847867004535238",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532613697542860800/"
+      },
+      "watch_status": "ok"
+    },
+    {
+      "id": "frigadehq/yogurt",
+      "kind": "github_repo",
+      "name": "FrigadeHQ/yogurt",
+      "url": "https://github.com/FrigadeHQ/yogurt",
+      "one_liner": "AI meeting notes that never leave your computer",
+      "category": "Memory, Notes & Knowledge",
+      "licence": "MIT",
+      "language": "TypeScript",
+      "published_at": "2026-11-26",
+      "videos": {
+        "instagram": "https://www.instagram.com/reel/DgOdtHEBjmo/",
+        "x": "https://x.com/siddaniagi/status/2126121203320738011",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531887073105195009/"
+      },
+      "watch_status": "ok"
+    }
+  ]
+}
