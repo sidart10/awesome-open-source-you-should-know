@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21",
-  "count": 5,
+  "updated_at": "2026-12-22",
+  "count": 6,
   "categories": [
     "AI Agents & Automation",
     "Developer Tools & Coding",
@@ -9,6 +9,24 @@
     "Models, Routing & Inference"
   ],
   "items": [
+    {
+      "id": "leonxlnx/cinetic",
+      "kind": "github_repo",
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "one_liner": "Launch films made by your coding agent",
+      "category": "Developer Tools & Coding",
+      "licence": "MIT",
+      "language": "TypeScript",
+      "stars": 10134,
+      "published_at": "2026-12-22",
+      "videos": {
+        "instagram": "https://www.instagram.com/reel/DhQjJ1rRPxX/",
+        "youtube": "https://youtube.com/shorts/pPGf9Hw61Fo",
+        "linkedin": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7541187822695792641/"
+      },
+      "watch_status": "ok"
+    },
     {
       "id": "nvlabs/nanolize",
       "kind": "github_repo",
@@ -18,7 +36,7 @@
       "category": "Developer Tools & Coding",
       "licence": "Apache-2.0",
       "language": "Python",
-      "stars": 1751,
+      "stars": 1763,
       "published_at": "2026-12-21",
       "videos": {
         "instagram": "https://www.instagram.com/reel/DhN-bT-uBGU/",
@@ -37,7 +55,7 @@
       "category": "Models, Routing & Inference",
       "licence": "MIT",
       "language": "Rust",
-      "stars": 2501,
+      "stars": 2500,
       "published_at": "2026-12-20",
       "videos": {
         "instagram": "https://www.instagram.com/reel/DhLZq9WyG_v/",
